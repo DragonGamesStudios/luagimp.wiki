@@ -1,4 +1,4 @@
-This is luagimp documentation. You will be able to fin here information about usage of functions and modules.
+This is luagimp documentation. You will be able to find here information about usage of functions and modules.
 
 <strong>Warning: Not all functions are implemented yet. The wiki gives information about existing functions.</strong>
 
