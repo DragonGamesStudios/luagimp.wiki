@@ -15,6 +15,7 @@ luagimp.file
 
 You will find the directory in AppData. (win+r, %appdata%, LOVE directory->name-of-your-directory directory).
 <hr>
+
 <h1>Functions:</h1>
 <ul>
 <li>[[new()|luagimp.file.new()]]</li>
@@ -24,3 +25,4 @@ You will find the directory in AppData. (win+r, %appdata%, LOVE directory->name-
 <ul>
 <li>[[variables.files|luagimp.file.variables.files]]</li>
 </ul>
+This module is an element of [[luagimp|luagimp]]
