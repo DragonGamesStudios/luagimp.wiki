@@ -26,3 +26,7 @@ luagimp
 <ul>
 <li>[[_DEBUG|luagimp._DEBUG]]</li>
 </ul>
+<h1>Fields (read-only):</h1>
+<ul>
+<li>[[variables.active_file|luagimp.variables.active_file]]</li>
+</ul>
