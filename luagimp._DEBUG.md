@@ -1,4 +1,4 @@
-`luagimp._DEBUG` field tells luaGIMP if it should log things or not. If set to true, [[luagimp.log|luagimp.log]] will work properly. If not, nothing will be written. Howeverm the help function works anyway. This variable is set to false by default.
+`luagimp._DEBUG` field tells luaGIMP if it should log things or not. If set to true, [[luagimp.log|luagimp.log]] will work properly. If not, nothing will be written. However, the help function works anyway. This variable is set to false by default.
 <h1>Usage:</h1>
 
 ```
