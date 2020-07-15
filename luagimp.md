@@ -19,8 +19,8 @@ luagimp
 <h1>Functions:</h1>
 <ul>
 <li>[[help()|luagimp.help()]]</li>
-<li>[[log()|luagimp.log()]]</li>
 <li>[[init()|luagimp.init()]]</li>
+<li>[[log()|luagimp.log()]]</li>
 <li>[[set_log_output()|luagimp.set_log_output()]]</li>
 </ul>
 <h1>Fields (safe to use):</h1>
