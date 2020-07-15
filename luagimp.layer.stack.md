@@ -7,8 +7,8 @@ luagimp.layer.stack
 <hr>
 <h1>Functions:</h1>
 <ul>
-<li>[[select|luagimp.layer.stack.select]]</li>
-<li>[[move|luagimp.layer.stack.move]]</li>
 <li>[[delete|luagimp.layer.stack.delete]]</li>
+<li>[[move|luagimp.layer.stack.move]]</li>
+<li>[[select|luagimp.layer.stack.select]]</li>
 </ul>
 This module is an element of [[luagimp.layer]]
