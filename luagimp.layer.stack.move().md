@@ -1,4 +1,4 @@
-`luagimp.layer.stack.move` function moves layers in the stack. It takes from one to two arguments: layer and information where to move the layer. When only one argument is given, the layer is set to [[luagimp.variables.active_file.active_layer]] and the argument is interpreted as information where to move the layer. Layer can be defined by a table or number, and information where to move can be either number or string.
+`luagimp.layer.stack.move()` function moves layers in the stack. It takes from one to two arguments: layer and information where to move the layer. When only one argument is given, the layer is set to [[luagimp.variables.active_file.active_layer]] and the argument is interpreted as information where to move the layer. Layer can be defined by a table or number, and information where to move can be either number or string.
 
 # layer argument: number
 When layer is defined by number, for example _n_, the function moves the layer on the _n_-th index. When layer on defined index does not exist, the function will raise an error.
