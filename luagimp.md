@@ -14,6 +14,7 @@ luagimp
 <h1>Modules:</h1>
 <ul>
 <li>[[file|luagimp.file]]</li>
+<li>[[layer|luagimp.layer]]</li>
 </ul>
 <h1>Functions:</h1>
 <ul>
