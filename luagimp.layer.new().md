@@ -1,4 +1,4 @@
-`luagimp.layer.new` function creates new layer. Like [[luagimp.file.new]], it takes one argument - model.
+`luagimp.layer.new()` function creates new layer. Like [[luagimp.file.new()]], it takes one argument - model.
 
 <strong>WARNING: Needs [[luagimp.variables.active_file]] to work properly.</strong>
 
