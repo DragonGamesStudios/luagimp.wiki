@@ -1,4 +1,4 @@
-`luagimp.file.new()` function creates new file basing on given data in argument. As an argument, it takes one table - file model.<br>
+`luagimp.file.new()` function creates new file basing on given data in argument. As an argument, it takes one table - file model. It automatically creates new layer with name "background" and sets it as the active layer.<br>
 <strong>WARNING: This function automatically sets created file as the active file</strong>
 <h1>Usage:</h1>
 
