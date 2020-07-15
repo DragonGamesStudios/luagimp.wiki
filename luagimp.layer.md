@@ -11,7 +11,7 @@ luagimp.layer
 </ul>
 <h1>Functions:</h1>
 <ul>
-<li>[[new|luagimp.layer.new]]</li>
-<li>[[set_switch|luagimp.layer.set_switch]]</li>
+<li>[[new()|luagimp.layer.new()]]</li>
+<li>[[set_switch()|luagimp.layer.set_switch()]]</li>
 </ul>
 This module is an element of [[luagimp]]
