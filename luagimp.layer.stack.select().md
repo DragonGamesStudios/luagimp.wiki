@@ -1,4 +1,4 @@
-`luagimp.layer.stack.select` function selects layer based on what given argument. It take one argument, which can be either string, number or table. The selected layer becomes [[luagimp.variables.active_file.active_layer]]<br>
+`luagimp.layer.stack.select()` function selects layer based on what given argument. It take one argument, which can be either string, number or table. The selected layer becomes [[luagimp.variables.active_file.active_layer]]<br>
 <strong>WARNING: This function needs [[luagimp.variables.active_file]] to work.</strong>
 ### argument: string
 You can give string as an argument to the function, it can be either "top", "bottom", "below", "above".
