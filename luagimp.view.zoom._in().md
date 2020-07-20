@@ -9,6 +9,11 @@ luagimp.file.new{name="file"}
 -- creating new view
 luagimp.view.new()
 
+-- zoom = 1
+
+-- zooming in
+luagimp.view.zoom_in(2)
+
 -- zoom = 2
 
 -- zooming in
