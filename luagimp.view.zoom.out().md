@@ -1,4 +1,4 @@
-`luagimp.view.zoom._in()` function zooms out your view by given value. It's exact opposite of [[luagimp.view.zoom._in()]]. <br>
+`luagimp.view.zoom.out()` function zooms out your view by given value. It's exact opposite of [[luagimp.view.zoom._in()]]. <br>
 
 # Usage:
 ```
