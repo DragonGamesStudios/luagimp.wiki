@@ -3,7 +3,7 @@
 # Usage:
 ```
 -- creating new file
-luagimp.file.new{name="file"}
+luagimp.file.new{}
 
 -- creating new view
 luagimp.view.new()
