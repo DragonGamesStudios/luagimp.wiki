@@ -15,6 +15,7 @@ luagimp
 <ul>
 <li>[[file|luagimp.file]]</li>
 <li>[[layer|luagimp.layer]]</li>
+<li>[[view|luagimp.view]]</li>
 </ul>
 <h1>Functions:</h1>
 <ul>
