@@ -10,8 +10,8 @@ luagimp.view
 * [[zoom|luagimp.view.zoom]]
 
 # Functions
-* [[new|luagimp.view.new]]
-* [[update|luagimp.view.update]]
-* [[draw|luagimp.view.draw]]
+* [[new()|luagimp.view.new()]]
+* [[update()|luagimp.view.update()]]
+* [[draw()|luagimp.view.draw()]]
 
 This module is an element of [[luagimp]]
